@@ -1,0 +1,12 @@
+umpy
+pandas
+matplotlib
+scipy
+scikit-learn
+statsmodels
+prophet
+tensorflow
+keras
+torch
+IPython
+cloudpickle
